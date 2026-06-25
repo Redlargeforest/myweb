@@ -1,0 +1,525 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="TECON - Thmiuler Everything Connection, 斯姆勒全联科技，面向汽车、航空、军工、科研的 FMI/TCP 联合仿真数据连接平台。">
+  <meta name="keywords" content="TECON,斯姆勒全联科技,Thmiuler,联合仿真,FMU,FMI,汽车仿真,航空仿真,军工仿真,科研仿真,数据连接">
+  <title>TECON | 斯姆勒全联科技 — Thmiuler Everything Connection</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+SC:wght@400;500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div id="loader" class="loader">
+    <div class="loader-spinner"></div>
+  </div>
+
+  <header class="site-header" id="header">
+    <div class="header-inner">
+      <a class="brand" href="#hero" aria-label="TECON 首页">
+        <span class="brand-icon">
+          <svg width="40" height="40" viewBox="0 0 100 100" fill="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="lg" x1="0" y1="0" x2="100" y2="100">
+                <stop offset="0%" stop-color="#1a6dd4"/>
+                <stop offset="100%" stop-color="#0f2b4a"/>
+              </linearGradient>
+            </defs>
+            <polygon points="50 4, 86 27, 86 73, 50 96, 14 73, 14 27" fill="url(#lg)"/>
+            <path d="M38 34 L62 34 L62 40 L53 40 L53 66 L47 66 L47 40 L38 40 Z" fill="#fff"/>
+            <circle cx="50" cy="18" r="4" fill="#70d7ff"/>
+            <circle cx="72" cy="36" r="3.5" fill="#70d7ff"/>
+            <circle cx="72" cy="64" r="3.5" fill="#70d7ff"/>
+            <circle cx="50" cy="82" r="4" fill="#70d7ff"/>
+            <circle cx="28" cy="64" r="3.5" fill="#70d7ff"/>
+            <circle cx="28" cy="36" r="3.5" fill="#70d7ff"/>
+            <path d="M50 22 Q64 28 70 35" stroke="#70d7ff" stroke-width="1.5" fill="none" opacity="0.6"/>
+            <path d="M73 39 Q78 50 73 61" stroke="#70d7ff" stroke-width="1.5" fill="none" opacity="0.6"/>
+            <path d="M70 65 Q60 76 50 78" stroke="#70d7ff" stroke-width="1.5" fill="none" opacity="0.6"/>
+            <path d="M47 78 Q36 72 30 63" stroke="#70d7ff" stroke-width="1.5" fill="none" opacity="0.6"/>
+            <path d="M28 58 Q24 48 28 39" stroke="#70d7ff" stroke-width="1.5" fill="none" opacity="0.6"/>
+            <path d="M30 34 Q38 26 47 22" stroke="#70d7ff" stroke-width="1.5" fill="none" opacity="0.6"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>TECON</strong>
+          <small>斯姆勒全联科技</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="主导航">
+        <a href="#industries">行业方案</a>
+        <a href="#platform">技术平台</a>
+        <a href="#workflow">工作流程</a>
+        <a href="#advantages">核心优势</a>
+        <a href="#contact">联系我们</a>
+      </nav>
+      <button class="nav-toggle" aria-label="切换导航菜单" id="navToggle">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO ===== -->
+    <section id="hero" class="hero">
+      <div class="hero-bg" role="img" aria-label="先进工业研发与联合仿真场景"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-particles" id="heroParticles"></div>
+      <div class="hero-content">
+        <div class="hero-badge" data-anim="fade-up">Thmiuler Everything Connection</div>
+        <h1 data-anim="fade-up" data-delay="150">
+          <span class="hero-hl">TECON</span>
+        </h1>
+        <p class="hero-sub" data-anim="fade-up" data-delay="300">斯姆勒全联科技</p>
+        <p class="hero-desc" data-anim="fade-up" data-delay="450">
+          面向汽车、航空、军工、科研四大行业，
+          将不同工业软件、实验台架、算法模型和科研系统连接成可调度、可追踪、可复用的联合仿真网络。
+        </p>
+        <div class="hero-actions" data-anim="fade-up" data-delay="600">
+          <a class="btn btn-primary" href="#industries">探索行业方案</a>
+          <a class="btn btn-outline" href="#platform">了解技术平台</a>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <span>向下滚动</span>
+        <div class="scroll-arrow"></div>
+      </div>
+    </section>
+
+    <!-- ===== STATS ===== -->
+    <section class="stats-band" aria-label="核心能力摘要">
+      <div class="stats-grid">
+        <div class="stat-item">
+          <div class="stat-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <strong>FMI</strong>
+          <span>标准 Co-Simulation FMU</span>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+          </div>
+          <strong>Real 数组</strong>
+          <span>高速数据交互</span>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          </div>
+          <strong>.econ</strong>
+          <span>工程保存与复用</span>
+        </div>
+        <div class="stat-item">
+          <div class="stat-icon">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+          </div>
+          <strong>Multi-Node</strong>
+          <span>多软件数据流组态</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== INDUSTRIES ===== -->
+    <section id="industries" class="section industries-section">
+      <div class="container">
+        <div class="section-head" data-anim="fade-up">
+          <span class="section-tag">Industry Focus</span>
+          <h2>深耕四大高端制造与科研领域</h2>
+          <p class="section-desc">
+            TECON 针对每一个行业的特殊需求，提供从协议适配、模型集成到系统联调的端到端联合仿真数据连接方案。
+          </p>
+        </div>
+        <div class="industries-grid">
+          <article class="industry-card" data-anim="fade-up" data-delay="100">
+            <div class="industry-img">
+              <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=82" alt="汽车工程研发" loading="lazy">
+              <div class="industry-img-overlay">
+                <span>了解方案 →</span>
+              </div>
+            </div>
+            <div class="industry-body">
+              <div class="industry-icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M5 17H3v-4l5-3 3-2 5 3 5 3v4h-2"/><path d="M19 17h-2"/><path d="M12 8V5"/><path d="M12 5h3"/><path d="M12 5h-3"/></svg>
+              </div>
+              <h3>汽车</h3>
+              <p class="industry-tagline">整车、动力系统、Adams 联合仿真</p>
+              <p>直接串联 Amesim、Simulink、CarSim、AVL Cruise 等工具的数据，通过 TECON 实时路由打通控制算法、台架测试和多物理域联合仿真数据流。</p>
+              <ul class="industry-features">
+                <li>多软件模型 FMU 互联</li>
+                <li>动力系统与热管理协同仿真</li>
+                <li>ADAS 感知-决策-控制闭环验证</li>
+              </ul>
+            </div>
+          </article>
+          <article class="industry-card" data-anim="fade-up" data-delay="200">
+            <div class="industry-img">
+              <img src="https://images.unsplash.com/photo-1540962351504-03099e0a754b?auto=format&fit=crop&w=900&q=82" alt="航空工程" loading="lazy">
+              <div class="industry-img-overlay">
+                <span>了解方案 →</span>
+              </div>
+            </div>
+            <div class="industry-body">
+              <div class="industry-icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+              </div>
+              <h3>航空</h3>
+              <p class="industry-tagline">飞控、机电、航电多专业联合验证</p>
+              <p>支持飞控系统、液压系统、航电任务系统等多专业模型的 专业工业客户端白盒集成，在 TECON 画布中完成复杂系统级仿真拓扑搭建与联合调试。</p>
+              <ul class="industry-features">
+                <li>飞控-液压-航电多域联合仿真</li>
+                <li>系统架构虚拟集成与验证</li>
+                <li>模型在环（MIL）快速迭代</li>
+              </ul>
+            </div>
+          </article>
+          <article class="industry-card" data-anim="fade-up" data-delay="300">
+            <div class="industry-img">
+              <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=900&q=82" alt="军工与国防" loading="lazy">
+              <div class="industry-img-overlay">
+                <span>了解方案 →</span>
+              </div>
+            </div>
+            <div class="industry-body">
+              <div class="industry-icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              </div>
+              <h3>军工</h3>
+              <p class="industry-tagline">装备仿真、半实物联调、数据安全</p>
+              <p>支持军工院所和国防实验室的模型互联、半实物仿真（HIL）集成、算法验证和多源数据采集转发，满足严苛的安全与保密要求。</p>
+              <ul class="industry-features">
+                <li>半实物仿真（HIL）快速对接</li>
+                <li>多源传感数据融合与转发</li>
+                <li>安全可控的内网部署方案</li>
+              </ul>
+            </div>
+          </article>
+          <article class="industry-card" data-anim="fade-up" data-delay="400">
+            <div class="industry-img">
+              <img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=900&q=82" alt="科研与实验室" loading="lazy">
+              <div class="industry-img-overlay">
+                <span>了解方案 →</span>
+              </div>
+            </div>
+            <div class="industry-body">
+              <div class="industry-icon">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.8 2.3A.3.3 0 1 0 5 2H4a2 2 0 0 0-2 2v5a6 6 0 0 0 6 6v0a6 6 0 0 0 6-6V4a2 2 0 0 0-2-2h-1a.2.2 0 1 0 .2.3"/><path d="M8 15v3"/><path d="M12 15v3"/><path d="M8 21h8"/></svg>
+              </div>
+              <h3>科研</h3>
+              <p class="industry-tagline">高校、实验室模型互联与数据协作</p>
+              <p>适用于高校、研究院所和各类实验室的跨学科模型互联、多物理场耦合仿真、算法快速验证及多设备数据采集与协同处理。</p>
+              <ul class="industry-features">
+                <li>多物理场耦合模型集成</li>
+                <li>实验数据实时采集与路由</li>
+                <li>跨团队模型共享与协作</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== PLATFORM ===== -->
+    <section id="platform" class="section platform-section">
+      <div class="container">
+        <div class="section-head" data-anim="fade-up">
+          <span class="section-tag">Platform</span>
+          <h2>一套画布，管理所有工业客户端数据流</h2>
+          <p class="section-desc">
+            TECON 可导出独立的工业客户端，客户端内部集成数据处理算法及时间轴同步技术。
+            由 TECON 服务端统一管理拓扑、端口和路由，并在统一的仿真时间轴上进行同步调度，
+            确保各客户端数据流在正确的时序下完成交换与协同。
+          </p>
+        </div>
+        <div class="platform-grid" data-anim="fade-up">
+          <div class="platform-visual">
+            <div class="visual-frame">
+              <div class="frame-toolbar">
+                <span></span><span></span><span></span>
+                <b>TECON Data Flow</b>
+              </div>
+              <div class="frame-canvas">
+                <!-- AMESIM -->
+                <div class="sw-card sw-amesim" style="top:48px;left:30px;">
+                  <div class="sw-badge">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M12 1v4"/><path d="M12 19v4"/><path d="M1 12h4"/><path d="M19 12h4"/><path d="M4.22 4.22l2.83 2.83"/><path d="M16.95 16.95l2.83 2.83"/><path d="M4.22 19.78l2.83-2.83"/><path d="M16.95 7.05l2.83-2.83"/></svg>
+                  </div>
+                  <strong>AMESIM</strong>
+                  <span class="sw-tag">机械液压</span>
+                </div>
+                <!-- FLUENT -->
+                <div class="sw-card sw-fluent" style="top:48px;right:30px;">
+                  <div class="sw-badge">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M2 12c0-5.5 4-10 10-10s10 4.5 10 10-4 10-10 10"/><path d="M7 12c0-3 2-5 5-5s5 2 5 5"/><path d="M12 2v20"/></svg>
+                  </div>
+                  <strong>FLUENT</strong>
+                  <span class="sw-tag">流体 CFD</span>
+                </div>
+                <!-- Simulink -->
+                <div class="sw-card sw-simulink" style="bottom:36px;left:20px;">
+                  <div class="sw-badge">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+                  </div>
+                  <strong>Simulink</strong>
+                  <span class="sw-tag">控制建模</span>
+                </div>
+                <!-- CarSim -->
+                <div class="sw-card sw-carsim" style="bottom:36px;right:20px;">
+                  <div class="sw-badge">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/><path d="M5 17H3v-4l5-3 3-2 5 3 5 3v4h-2"/></svg>
+                  </div>
+                  <strong>CarSim</strong>
+                  <span class="sw-tag">车辆动力学</span>
+                </div>
+                <!-- Center: Fighter Jet -->
+                <div class="sw-center">
+                  <div class="sw-center-ring"></div>
+                  <div class="sw-center-pulse"></div>
+                  <svg class="sw-jet" width="80" height="80" viewBox="0 0 100 100" fill="none">
+                    <path d="M50 8 L62 40 L92 44 L65 56 L50 92 L35 56 L8 44 L38 40 Z" fill="currentColor" opacity="0.95"/>
+                    <path d="M37 52 L50 60 L63 52" stroke="#fff" stroke-width="2" fill="none"/>
+                    <path d="M42 44 L50 48 L58 44" stroke="#fff" stroke-width="1.5" fill="none"/>
+                  </svg>
+                  <div class="sw-center-label">联合仿真目标</div>
+                </div>
+                <!-- Connection lines -->
+                <svg class="sw-lines" viewBox="0 0 600 380" aria-hidden="true">
+                  <defs>
+                    <marker id="arrow1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                      <path d="M0 0 L10 5 L0 10 Z" fill="var(--accent)"/>
+                    </marker>
+                  </defs>
+                  <path class="sl sl-amesim" d="M120 115 Q160 85 220 130 Q270 165 300 170" marker-end="url(#arrow1)"/>
+                  <path class="sl sl-fluent" d="M480 115 Q440 85 380 130 Q330 165 300 170" marker-end="url(#arrow1)"/>
+                  <path class="sl sl-simulink" d="M120 280 Q210 250 260 210 Q280 195 295 180" marker-end="url(#arrow1)"/>
+                  <path class="sl sl-carsim" d="M480 280 Q390 250 340 210 Q320 195 305 180" marker-end="url(#arrow1)"/>
+                </svg>
+                <!-- Animated dots -->
+                <div class="sw-dot sw-dot-1"></div>
+                <div class="sw-dot sw-dot-2"></div>
+                <div class="sw-dot sw-dot-3"></div>
+                <div class="sw-dot sw-dot-4"></div>
+              </div>
+            </div>
+          </div>
+          <div class="platform-features">
+            <div class="pf-item">
+              <div class="pf-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              </div>
+              <div>
+                <h4>客户端接口自动导出</h4>
+                <p>按节点端口数量和名称自动生成工业客户端接口，简化数据串联配置</p>
+              </div>
+            </div>
+            <div class="pf-item">
+              <div class="pf-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
+              </div>
+              <div>
+                <h4>可视化路由</h4>
+                <p>输出端口支持一对多、分支和回环拓扑，所见即所得</p>
+              </div>
+            </div>
+            <div class="pf-item">
+              <div class="pf-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+              </div>
+              <div>
+                <h4>同步步进</h4>
+                <p>统一时间轴同步调度，确保所有工业客户端数据流在同一仿真时间内完成交换</p>
+              </div>
+            </div>
+            <div class="pf-item">
+              <div class="pf-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+              </div>
+              <div>
+                <h4>实时观测</h4>
+                <p>节点状态灯、运行进度、端口数值和曲线绘图快速定位问题</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CAPABILITIES ===== -->
+    <section class="capability-band" aria-label="核心技术能力">
+      <div class="container">
+        <div class="section-head centered" data-anim="fade-up">
+          <span class="section-tag">Core Technology</span>
+          <h2>四大核心技术，驱动高效协同仿真</h2>
+        </div>
+        <div class="cap-grid" data-anim="fade-up">
+          <div class="cap-card">
+            <div class="cap-card-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+            </div>
+            <h3>FMI协议兼容</h3>
+            <p>完全遵循 FMI Co-Simulation 接口规范，导出的 FMU 可在任何支持该标准的仿真平台中运行。</p>
+          </div>
+          <div class="cap-card">
+            <div class="cap-card-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+            </div>
+            <h3>数据传输协议</h3>
+            <p>轻量级数据传输协议，专为 real 数组优化，延迟低、吞吐高，适合高频仿真联调场景。</p>
+          </div>
+          <div class="cap-card">
+            <div class="cap-card-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="8" height="8" rx="2"/><rect x="14" y="2" width="8" height="8" rx="2"/><rect x="14" y="14" width="8" height="8" rx="2"/><rect x="2" y="14" width="8" height="8" rx="2"/></svg>
+            </div>
+            <h3>Qt 可视化组态</h3>
+            <p>基于 Qt 框架的服务端画布，支持拖拽布局、直角连线、节点配置和工程保存（.econ），降低使用门槛。</p>
+          </div>
+          <div class="cap-card">
+            <div class="cap-card-icon">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3>多节点拓扑路由</h3>
+            <p>支持任意数量工业客户端组成仿真网络，服务端完成数据流的统一调度和严格的端口间路由。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== WORKFLOW ===== -->
+    <section id="workflow" class="section workflow-section">
+      <div class="container">
+        <div class="section-head" data-anim="fade-up">
+          <span class="section-tag">Workflow</span>
+          <h2>四步完成从组态到联合仿真</h2>
+          <p class="section-desc">TECON 的工作流程简洁清晰，让工程师能够快速上手并投入实际联合仿真任务。</p>
+        </div>
+        <ol class="workflow-timeline" data-anim="fade-up">
+          <li class="wf-step">
+            <div class="wf-num">01</div>
+            <div class="wf-body">
+              <h3>创建客户端节点</h3>
+              <p>配置输入/输出端口数量和名称，端口名会同步到导出的 FMU 的 modelDescription.xml 中。</p>
+            </div>
+          </li>
+          <li class="wf-step">
+            <div class="wf-num">02</div>
+            <div class="wf-body">
+              <h3>绘制数据流拓扑</h3>
+              <p>在画布上用直角连线描述上游输出到下游输入的真实路由关系，拓扑可保存为 .econ 工程文件。</p>
+            </div>
+          </li>
+          <li class="wf-step">
+            <div class="wf-num">03</div>
+            <div class="wf-body">
+              <h3>客户端</h3>
+              <p>导出数据串联客户端，内部包含数据传输算法</p>
+            </div>
+          </li>
+          <li class="wf-step">
+            <div class="wf-num">04</div>
+            <div class="wf-body">
+              <h3>跨软件同步运行</h3>
+              <p>加载导出的客户端</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ===== ADVANTAGES ===== -->
+    <section id="advantages" class="section advantages-section">
+      <div class="container">
+        <div class="section-head" data-anim="fade-up">
+          <span class="section-tag">Why TECON</span>
+          <h2>让不同系统真正接起来，而不是各自孤岛运行</h2>
+        </div>
+        <div class="advantages-grid" data-anim="fade-up">
+          <div class="adv-card">
+            <div class="adv-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <h3>标准兼容</h3>
+            <p>适配支持 FMI 的所有商业软件和自研模型，无需修改现有工具链。</p>
+          </div>
+          <div class="adv-card">
+            <div class="adv-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 12l2 2 4-4"/></svg>
+            </div>
+            <h3>集中路由</h3>
+            <p>服务端统一处理节点数据流，拓扑清晰可管理。</p>
+          </div>
+          <div class="adv-card">
+            <div class="adv-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            </div>
+            <h3>轻量高效</h3>
+            <p>协议极简，轻量高效，适合高频仿真联调和实时系统。</p>
+          </div>
+          <div class="adv-card">
+            <div class="adv-icon">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3>工程可复现</h3>
+            <p>拓扑配置保存为 .econ 文件，可版本化管理、团队交接，确保每次联调结果一致。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-text" data-anim="fade-up">
+            <span class="section-tag light">Contact</span>
+            <h2>需要把你的仿真软件和实验系统连接起来？</h2>
+            <p>欢迎联系 TECON，讨论汽车、航空、军工、科研等复杂工程场景下的联合仿真和数据流集成方案。</p>
+          </div>
+          <div class="contact-card" data-anim="fade-up" data-delay="150">
+            <div class="contact-method">
+              <span>电话</span>
+              <a href="tel:15776379085">15776379085</a>
+            </div>
+            <div class="contact-method">
+              <span>微信</span>
+              <strong>同号</strong>
+            </div>
+            <div class="contact-method">
+              <span>邮箱</span>
+              <a href="mailto:thmiuler@gmail.com">thmiuler@gmail.com</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <strong>TECON</strong>
+          <span>Thmiuler Everything Connection</span>
+          <small>斯姆勒全联科技</small>
+        </div>
+        <div class="footer-links">
+          <a href="#industries">行业方案</a>
+          <a href="#platform">技术平台</a>
+          <a href="#workflow">工作流程</a>
+          <a href="#advantages">核心优势</a>
+          <a href="#contact">联系我们</a>
+        </div>
+      </div>
+      <div class="footer-divider"></div>
+      <p class="footer-copy">&copy; 2025 TECON — Thmiuler Everything Connection. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
